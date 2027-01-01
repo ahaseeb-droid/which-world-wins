@@ -1,0 +1,1 @@
+function wr(s,f,mw){c.save();c.font=f;c.letterSpacing='0px';const o=[];let l='';for(const w of s.split(' ')){const q=l?l+' '+w:w;if(c.measureText(q).width>mw&&l){o.push(l);l=w}else l=q}o.push(l);c.restore();return o}
